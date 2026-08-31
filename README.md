@@ -2,6 +2,7 @@
 
 Я собираю **AI-ботов**, автоматизации и аккуратный backend для digital-бизнеса.
 Фокус - Telegram, OpenAI, интеграции с CRM.
+
 **kotovdmiser1981/kotovdmiser1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
