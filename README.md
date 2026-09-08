@@ -109,8 +109,6 @@
 
 **Stack:** Python · OpenAI API · LangChain · ChromaDB · Telegram Bot API · RAG
 
-🔗 [View Repository](https://github.com/kotovdmiser1981/Assistant-Flow)
-
 ---
 
 ## 📚 RAG System
